@@ -1,0 +1,36 @@
+@rootURL = http://localhost:5277
+
+GET {{rootURL}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{rootURL}}/api/books/
+Accept: application/json
+
+###
+GET {{rootURL}}/api/books/2
+Accept: application/json
+
+###
+POST {{rootURL}}/api/books/
+Content-Type: application/json
+{
+  "id" : 4,
+  "title" : "Pengembala Hewan",
+  "author" : "Ahmad Syauqi",
+  "YearPublished" : 2025
+}
+
+###
+PUT {{rootURL}}/api/books/1
+Content-Type: application/json
+{
+  "id" : 4,
+  "title" : "Tutorial Microsoft",
+  "author" : "Rifqi Fauzi",
+  "YearPublished" : 2020
+}
+
+###
+DELETE {{rootURL}}/api/books/2
+
